@@ -1,1 +1,1 @@
-.
+I have created my wiki page.
