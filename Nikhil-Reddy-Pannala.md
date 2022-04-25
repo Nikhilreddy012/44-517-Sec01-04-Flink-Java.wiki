@@ -1,1 +1,2 @@
-I have created my wiki page.
+- I have started with the wordcount quickstart code.
+- I have created my wiki page.
