@@ -35,7 +35,7 @@ mvn compile exec:java -D exec.mainClass=org.apache.beam.examples.WordCount `
 ## Execute PR Quick Start
 
 ```PowerShell
-mvn compile exec:java -D exec.mainClass=edu.nwmissouri.deccancharges.BalajiSarvepalli.MinimalPageRankBalaji
+mvn compile exec:java -D exec.mainClass=edu.nwmissouri.deccancharges.Balajisarvepalli.MinimalPageRankBalaji
 
 
 ```
@@ -46,3 +46,5 @@ Updated Readme
 2. Created the Votingpage
 
 3. Working on the MinimalPageRank
+
+Done job 2 with the 50 iterations
